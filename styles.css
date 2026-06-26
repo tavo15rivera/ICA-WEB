@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+padding: 30px;
+    background-color: #f4f6f8;
+}
+
+h1 {
+    color: #0066cc;
+}
+
+h2 {
+    color: #333333;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004c99;
+}
+
+#resultadoICA {
+    margin-top: 20px;
+    background: white;
+    border: 2px solid #0d6efd;
+    border-radius: 12px;
+    padding: 20px;
+    color: #222;
+    line-height: 1.8;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.parametro {
+    border: 1px solid #cccccc;
+    background-color: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+#calcularICA {
+    background-color: #28a745;
+    font-size: 18px;
+    font-weight: bold;
+}
+.parametro input {
+    width: 28%;
+    margin-right: 10px;
+}
+.encabezado{
+    background: linear-gradient(90deg,#0d6efd,#0099cc);
+    color:white;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.encabezado h1{
+    margin:0;
+    font-size:36px;
+}
+
+.encabezado p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.95;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ICA Agua</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container"></div>
+
+    <header class="encabezado">
+
+    <h1>Calculadora del Índice de Calidad del Agua (ICA)</h1>
+
+    <p>
+        Método Canadiense (CCME WQI)
+    </p>
+
+</header>
+
+    <h2>Datos del Monitoreo</h2>
+
+    <input type="text" placeholder="Responsable">
+
+    <input type="text" placeholder="Código del Punto">
+
+    <input type="text" placeholder="Coordenada X">
+
+    <input type="text" placeholder="Coordenada Y">
+
+    <input type="date">
+
+<h2>Parámetros de Calidad de Agua</h2>
+
+<button id="agregarParametro">Agregar Parámetro</button>
+<button id="cargarParametros">Cargar Parámetros Comunes</button>
+<div id="listaParametros"></div>
+<br>
+
+<button id="calcularICA">
+    Calcular ICA
+</button>
+<h2 id="resultadoICA">
+    ICA = --
+</h2>
+<script src="script.js"></script>
+</div>
+</body>
+</html>
